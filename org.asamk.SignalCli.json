@@ -32,9 +32,9 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/AsamK/signal-cli/releases/download/v0.14.10/signal-cli-0.14.10.tar.gz",
+                    "url": "https://github.com/AsamK/signal-cli/releases/download/v0.14.11/signal-cli-0.14.11.tar.gz",
                     "dest": "signal-cli",
-                    "sha256": "706a57d9faae7525cf732936efdabf210146e3c83f9e8ae7e4e62f5946121c33",
+                    "sha256": "8653c5eb2b6ca7ba7561a198142b5534b7aa082460e4080afa2968948d969c77",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/asamk/signal-cli/releases/latest",
@@ -45,7 +45,7 @@
                 {
                     "type": "file",
                     "url": "https://raw.githubusercontent.com/AsamK/signal-cli/master/data/org.asamk.SignalCli.metainfo.xml",
-                    "sha256": "b2754c82b87d06432c8dc833e322bf916296736505cc18a31c8ca6c8e14cc17e",
+                    "sha256": "d7ca88fb0ca7226aaf4ac8bb40d46b7a02d7ea01f374bd65c049d436123a3c13",
                     "x-checker-data": {
                         "type": "rotating-url",
                         "url": "https://raw.githubusercontent.com/AsamK/signal-cli/master/data/org.asamk.SignalCli.metainfo.xml"
